@@ -1,0 +1,172 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   background:url("bg10.jpg")center/cover;
+    padding: 30px;
+}
+
+.container {
+    width: 90%;
+    max-width: 850px;
+    min-height: 85vh;
+
+     background: linear-gradient(135deg,
+            #FFD93D,
+            #FFF8D6);
+    border-radius: 25px;
+
+    padding: 40px;
+
+    box-shadow:
+        0 15px 40px rgba(0, 0, 0, 0.2);
+
+    border: 3px solid #FFD93D;
+}
+
+h1 {
+    text-align: center;
+    color: #1A1A1A;
+    font-size: 3rem;
+    margin-bottom: 30px;
+}
+
+.balance-box {
+    background: #1A1A1A;
+    color: white;
+
+    text-align: center;
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    margin-bottom: 30px;
+}
+
+.balance-box h2 {
+    color: #FFD93D;
+    margin-bottom: 10px;
+}
+
+.balance-box h3 {
+    font-size: 2.5rem;
+}
+
+.form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.form input,
+.form select {
+    padding: 15px;
+    border: 2px solid #FFD93D;
+    border-radius: 12px;
+    font-size: 16px;
+}
+
+.form button {
+    grid-column: span 2;
+
+    padding: 15px;
+
+    background: #FFD93D;
+    color: #1A1A1A;
+
+    border: none;
+    border-radius: 12px;
+
+    font-size: 18px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: .3s;
+}
+
+.form button:hover {
+    background: #1A1A1A;
+    color: #FFD93D;
+}
+
+h2 {
+    color: #1A1A1A;
+    margin-bottom: 15px;
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 18px;
+
+    margin-bottom: 12px;
+
+    background: white;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.income {
+    border-left: 8px solid #00C853;
+}
+
+.expense {
+    border-left: 8px solid #FF3D00;
+}
+
+.delete-btn {
+    background: #1A1A1A;
+    color: white;
+
+    border: none;
+
+    padding: 8px 12px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background: red;
+}
+
+@media(max-width:700px) {
+
+    .container {
+        width: 100%;
+        padding: 25px;
+    }
+
+    .form {
+        grid-template-columns: 1fr;
+    }
+
+    .form button {
+        grid-column: span 1;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+}
